@@ -2,4 +2,7 @@
   <Project Path="#2/#2.csproj" />
   <Project Path="#3/#3.csproj" />
   <Project Path="HomeWork/HomeWork.csproj" />
+  <Project Path="Home_WOrk_2/Home_WOrk_2.csproj" Id="fb93254e-a920-4c64-98a4-e14c9cecf3cb" />
+  <Project Path="Home_Work_3/Home_Work_3.csproj" Id="950c421f-c4be-4ece-bf90-74164d68fe80" />
+  <Project Path="Home_Work_4/Home_Work_4.csproj" Id="7f42a4eb-71b0-49d3-84f2-a5cf7d9162e1" />
 </Solution>
